@@ -1,0 +1,34 @@
+{
+  "name": "libuv",
+  "version": "1.52.1.0",
+  "schemaVersion": 2,
+  "kind": "DynamicLib",
+  "description": "Multi-platform async I/O library (powers Node.js)",
+  "dependencies": {},
+  "options": {
+    "shared": {
+      "default": true,
+      "allowed": [true, false],
+      "description": "Build as shared library; set false for static"
+    }
+  },
+  "build": {
+    "system": "cmake",
+    "configs": [
+      "Debug",
+      "Release",
+      "RelWithDebInfo",
+      "MinSizeRel"
+    ],
+    "configure": [
+      "-DLIBUV_BUILD_SHARED=${options.shared}",
+      "-DLIBUV_BUILD_TESTS=OFF",
+      "-DLIBUV_BUILD_BENCH=OFF",
+      "-DBUILD_TESTING=OFF",
+      "-DCMAKE_DEBUG_POSTFIX=d",
+      "-DCMAKE_RELWITHDEBINFO_POSTFIX=rd",
+      "-DCMAKE_MINSIZEREL_POSTFIX=msr"
+    ],
+    "installDir": "install"
+  }
+}
