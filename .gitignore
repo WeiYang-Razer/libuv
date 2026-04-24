@@ -78,3 +78,10 @@ cmake-build-debug/
 libuv-*.tar.*
 /dist.libuv.org/
 /libuv-release-tool/
+
+# wyvrnpm-generated — do not commit
+/build/
+/wyvrn_internal/
+/wyvrn.lock
+/CMakePresets.json
+/CMakeUserPresets.json
