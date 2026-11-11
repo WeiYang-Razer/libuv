@@ -1,6 +1,6 @@
 {
   "name": "libuv",
-  "version": "1.52.1.0",
+  "version": "1.53.0.0",
   "schemaVersion": 2,
   "kind": "DynamicLib",
   "description": "Multi-platform async I/O library (powers Node.js)",
@@ -8,7 +8,10 @@
   "options": {
     "shared": {
       "default": true,
-      "allowed": [true, false],
+      "allowed": [
+        true,
+        false
+      ],
       "description": "Build as shared library; set false for static"
     }
   },
